@@ -1,23 +1,29 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import Navbar from './components/navbar';
+import About from './components/about';
+import Discover from './components/discover';
+import Features from './components/features';
+import Award from './components/award';
+import Gallery from './components/gallery';
+import News from './components/news';
+import Footer from './components/footer';
+import HeroSection from './components/heroSection';
 
 function App() {
+  const heroImg = process.env.PUBLIC_URL + '/image/hero-section.png'
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+  <Navbar />
+  <HeroSection/>
+  <About />
+  <Discover />
+  <Features />
+  <Award />
+  <Gallery />
+   <News />
+   <Footer/>
     </div>
   );
 }
